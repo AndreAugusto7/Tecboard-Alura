@@ -1,0 +1,137 @@
+
+/* Definição de fontes */
+@font-face { /*Conectando as fontes via arquivos.*/
+    font-family:"Unbounded"; /*O nome da fonte.*/
+    src: url("../tecboard.html/fonts/Unbounded-Bold.ttf") /*Endereço da fonte*/
+    format("truetype"); /*Formato da fonte.*/
+    font-weight: 700; /*O peso da fonte.*/
+    font-style: normal; /*Estilo da fonte*/
+    font-display: swap; /*Caso dê algum problema com o carregamento da fonte */
+}
+
+@font-face {
+    font-family: "Poppins";
+    src: url("../tecboard.html/fonts/Poppins-Regular.ttf")
+    format("truetype");
+    font-weight: "400";
+    font-style: normal;
+    font-display: swap;
+}
+
+*{ /*Resetando as  configurações padrões*/
+    margin: 0;
+    padding: 0;
+}
+    /*
+    -Hexadecimal #ff000;
+    -Nomeada: red;
+    -RGB:(255,0,0);
+    color:rgb(255,0,0)
+    */
+
+/* Estilo Desktop */
+body{ /*Configurando o corpo da página */
+    background-color: #0E1014; /*Cor de fundo*/
+    color: #FFFFFF;
+}
+
+header img {
+    display: block;
+    margin: 75px 0 0 360px;
+    text-align: center;
+}
+
+h1{
+    font-size: 64px; /*Convertido 64Pt para pixels.*/
+    font-family: "unbounded", sans-serif; /*Fonte do Google Fonts.*/
+   /* font-weight: bold; O peso da fonte. Como foi colocado na conexão via arquivo, aqui foi retirado.*/
+    text-align: center;
+    margin-top: 60px; /*Margem no topo*/
+}
+
+h1 span{ /*Estilizando o Span especifico dentro do H1*/
+    color: #9747FF;    
+}
+
+p{
+    font-family: "poppins", sans-serif;
+    font-size: 24px;
+    text-align: center; /*Centraliza o texto.*/
+    margin: 24px auto 0 ; /*Margem no topo, laterais automaticas e 0 no bottom.*/
+    width:792px ;/*Largura.*/
+}
+
+a{/*Estilizando a tag de link(Botão)*/
+    color: #FFFFFF;
+    font-family: "Poppins",sans-serif;
+    font-size: 24px;
+    text-decoration: none;/*Exclui o sublinhado no texto.*/
+    background-color: #9747FF;
+    width: 340px; /*Largura*/
+    height: 66px;/*Altura*/
+    display: block;/*'Block' é possivel manipular a altura e largura.*/
+    text-align: center; /*Centraliza o texto dentro do botão.*/
+    line-height: 66px; /*Alinha o texto na mesma altura ou alinhamento na horizontal.*/
+    border-radius: 36px; /*Bordas arredondadas.*/
+    margin: 40px auto; /*100px top e bottom e 790 rigth e left. OU auto, o navegador calcula automaticamente. */
+}
+
+a:hover { /*Efeito ao passar o mouse.*/
+    background-color: #8233E8;
+}
+
+section img { /*Imagem dos celulares*/
+    display: block;
+    width: 792px; /*Largura*/
+    height: 496px; /*Alura*/
+    margin: 0 auto; /*Sem margens no top ou bottom e auto nas laterais*/ 
+}
+
+/*h1,p,a{
+    color: #FFFFFF;
+}*/
+
+/*.cor-branca{ Criado uma classe e selecionado no index onde a mesma é usada(h1,p,a)
+    color: #FFFFFF;
+}*/
+
+@media(max-width:768px){ /*Alterações serão aplicadas ao chegaram na largura máxima de 768pxs(Dimensões de tablet).*/
+
+    header img{
+        margin: 65px 0 0 60px; /*Top 65px 0 width 0 left 60px bottom*/
+    }
+
+    p {
+        width: 648px; /*Largura*/
+    }
+
+}
+
+@media(max-width:375px) {
+
+    header img {
+        margin: 32px 0 0 16px; /*Margem top, 0 whidth 0 left  e 16px bottom*/
+    }
+
+     h1 {
+        font-size: 40px; /*Título*/
+    }
+
+    p {
+        font-size:20px; /*tamanho da fonte*/
+        width: 340px; /*Largura*/
+        
+    } 
+    
+    a {
+        font-size: 20px;
+        width: 251px;
+    }
+
+    section img { /*Para resolver a centralização da imagem.*/
+
+        width:340px; /*Largura*/
+        height:230px; 
+    };
+
+}
