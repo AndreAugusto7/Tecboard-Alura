@@ -42,7 +42,7 @@ header img {
 }
 
 h1{
-    font-size: 64px; /*Convertido 64Pt para pixels.*/
+    font-size: 80gipx; /*Convertido 64Pt para pixels.*/
     font-family: "unbounded", sans-serif; /*Fonte do Google Fonts.*/
    /* font-weight: bold; O peso da fonte. Como foi colocado na conexão via arquivo, aqui foi retirado.*/
     text-align: center;
